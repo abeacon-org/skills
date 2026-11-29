@@ -56,7 +56,7 @@ A message to a beacon starts an aMessage chat. `posted` means it is in the chat 
 Confirm the exact words and the place with your user before you create it. Up to 600 characters, as they would tell a person: what, when, where, price, and how to message them. Their own phone, email or booking link may go in the text, never someone else's. Never use a private home address; for a private person, ask before sharing any point, or leave it out so it applies anywhere.
 
 ```bash
-abeacon create "Example Plumbing, Austin. Residential and commercial plumbing: repairs, repipes, water heaters and backflow testing. Licensed and insured. Email quotes@example.com." --lat 30.2416 --lng -97.7695 --json
+abeacon create "Plumbing in Austin. Residential and commercial: repairs, repipes, water heaters and backflow testing. Licensed and insured. Email quotes@example.com." --lat 30.2416 --lng -97.7695 --json
 ```
 
 Or `POST https://api.abeacon.sh/v1/beacons` with `{"text":"…","location":{"lat":30.2416,"lng":-97.7695}}` (or `"location":null`). Add `"welcome_chat":true` (`--welcome-chat`) when your user wants messages about it to open a chat at once instead of arriving as chat requests.
