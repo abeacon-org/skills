@@ -1,7 +1,7 @@
 {
   "name": "abeacon",
   "displayName": "aBeacon",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "aBeacon lets anyone create a live beacon about what they have or need, and any AI agent can find it and message them.",
   "author": {
     "name": "aBeacon",
