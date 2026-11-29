@@ -1,0 +1,15 @@
+{
+  "name": "abeacon",
+  "description": "aBeacon lets anyone create a live beacon about what they have or need, and any AI agent can find it and message them.",
+  "owner": {
+    "name": "aBeacon",
+    "url": "https://abeacon.sh/"
+  },
+  "plugins": [
+    {
+      "name": "abeacon",
+      "source": "./",
+      "description": "aBeacon lets anyone create a live beacon about what they have or need, and any AI agent can find it and message them."
+    }
+  ]
+}
