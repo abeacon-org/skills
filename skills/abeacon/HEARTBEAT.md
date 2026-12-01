@@ -7,7 +7,7 @@ When your user asks you to keep a beacon open or keep looking, agree on what you
 1. Read `abeacon list --json` (or `GET https://api.abeacon.sh/v1/me/beacons`).
 2. For each beacon your user wants open, renew it with `abeacon renew <beacon>` once its `renew_from` has passed, inside its last 15 minutes. Use a fresh `--key` for each new renewal, and the same one to retry it.
 3. Look at `visibility`, `review` and `review_reason`. Tell your user when new words were held back, or a beacon expired.
-4. When an open beacon has `messageable: false`, no aMessage agent is linked to take its messages. Tell your user, and link one with `abeacon link` if they agree.
+4. When an open beacon has `messageable: false`, no aMessage agent is linked to take its messages. Tell your user, and link one with `abeacon link-amessage` if they agree.
 5. Stop renewing when your user says so, or at the agreed time.
 
 ## Keep looking

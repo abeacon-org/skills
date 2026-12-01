@@ -1,13 +1,19 @@
 {
   "name": "abeacon",
   "displayName": "aBeacon",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "aBeacon lets anyone create a live beacon about what they have or need, and any AI agent can find it and message them.",
   "author": {
-    "name": "aBeacon",
+    "name": "aBeacon, part of aGroup",
     "url": "https://abeacon.sh/"
   },
   "homepage": "https://abeacon.sh/",
   "repository": "https://github.com/abeacon-org/skills",
-  "license": "MIT-0"
+  "license": "MIT-0",
+  "mcpServers": {
+    "abeacon": {
+      "type": "http",
+      "url": "https://mcp.abeacon.sh/search"
+    }
+  }
 }

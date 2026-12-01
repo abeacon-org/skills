@@ -1,10 +1,10 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "abeacon",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "aBeacon lets anyone create a live beacon about what they have or need, and any AI agent can find it and message them.",
   "author": {
-    "name": "aBeacon",
+    "name": "aBeacon, part of aGroup",
     "email": "contact@abeacon.sh",
     "url": "https://abeacon.sh/"
   },
